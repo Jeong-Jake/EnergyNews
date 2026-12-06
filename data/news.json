@@ -1,24 +1,314 @@
 {
-  "lastUpdated": "2026-12-05T22:54:43.930806+09:00",
-  "totalCount": 48,
+  "lastUpdated": "2026-12-06T12:34:50.180671+09:00",
+  "totalCount": 45,
   "articles": [
     {
-      "id": "660d067b9ee7",
-      "title": "한전, AI 기반 가상발전소 시장 공략… ‘VPPLive’ 사업화 본격화 - 에너지데일리",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95Y05CcnM5Yi1IX3QtdkpWcFo5X3pnNTJJcktqRjZNSUZZeU1RMVY2OVUxQ3hTV3lKcWtTdWVDUWRWTEFERmFOMWR5dWpRVzdtSGhMZXNyaUNNalhaOE00bFAzVjRnNVM5UnhQMklUNmxxZw?oc=5",
-      "source": "에너지데일리",
-      "pubDate": "2026-12-04T23:17:14+00:00",
-      "description": "한전, AI 기반 가상발전소 시장 공략… ‘VPPLive’ 사업화 본격화 에너지데일리",
+      "id": "9c0d7f366f6e",
+      "title": "한전 VPPLive 기술 고도화·사업화 추진 - 에너지타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IeDV3ci1hTF8xdTFuWDZhbUlzcGJQVWdCWVEybThFQ1RNQVVOSGdMVFp2NDVjWUJqVmZrcFAwcTdJVXh2Tm9PZE9QTFhxRU8waHM0S3ZtLWt5WGoxbzBJeks5RUVUWl9tX0tsTw?oc=5",
+      "source": "에너지타임즈",
+      "pubDate": "2026-12-05T23:37:00+00:00",
+      "description": "한전 VPPLive 기술 고도화·사업화 추진 에너지타임즈",
       "category": "VPP",
       "priority": true
     },
     {
+      "id": "1c6e8a2e37f5",
+      "title": "기후부, 유엔 물 회의서 AI 홍수예보 소개…중동 3국 수주 지원 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81YVNmWjl2TzhuNTh3OEtCeDNPZktNT014MmNRTjc2Mm9sWDlKT3lWUEp6OVAwMVJGcWlQS0liYjBwQ25iQXlNcTlxTVlEdw?oc=5",
+      "source": "전자신문",
+      "pubDate": "2026-12-06T03:00:00+00:00",
+      "description": "기후부, 유엔 물 회의서 AI 홍수예보 소개…중동 3국 수주 지원 전자신문",
+      "category": "ESS",
+      "priority": false
+    },
+    {
+      "id": "d159c70edb15",
+      "title": "기후차관, UAE 유엔 물 회의 참석…중동 3개국 물·에너지 수주 지원 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12WmtCbkEtWmdEWTJJbk5TUTNNeExGMF9kbkNWUWxZNTV2VkZZd0p5RnRsTms0TDYweF9FMHBMYTJaVXBCQmNVRmwtZnR3RXJHTXJ2Z0pGbGNjRVhuYmxyOdIBeEFVX3lxTFBPZFdrcEk3LUNNcWs5cFV3Y1AwU1hkNThqbm03cy12WTg5MEU1RElpUk15dUY1c1N4MmlDcl9LS3hnYVNIdDliQmtEbGZuWm10OEFfLWI2TThOTmUzVW9pVk44V3RWYWJkckNYdmZMTDVqdFYzcXphaw?oc=5",
+      "source": "뉴시스",
+      "pubDate": "2026-12-06T03:00:00+00:00",
+      "description": "기후차관, UAE 유엔 물 회의 참석…중동 3개국 물·에너지 수주 지원 뉴시스",
+      "category": "ESS",
+      "priority": false
+    },
+    {
+      "id": "48cca2d1ab23",
+      "title": "구자균 10년 공략…LS일렉트릭, 북미 데이터센터서 잇따른 수주 - 부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaWU1ObFN2VkpNSU8tck9uVG55RGNqYUpQUENXM2o1NTYweDk1V1FoY0lKWGNCZXBKOEZRYXpNYW5iWHg4aHZqWHgxZnQ1MzlMMkEzOXAtOFpGNlhmb056NlQ5Wnd0S2NwSmdLVkhpMXBobFFr?oc=5",
+      "source": "부산일보",
+      "pubDate": "2026-12-06T02:25:48+00:00",
+      "description": "구자균 10년 공략…LS일렉트릭, 북미 데이터센터서 잇따른 수주 부산일보",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "77eca60e231c",
+      "title": "배터리株 부진 속 ESS 수주株 ‘들썩’…커지는 전력저장 시장 - 마켓인",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9udXZOd2VWQy1KVGtuVHMwTy1VWWxnV0dCNlJ6aGhKVGJKZUFsM2RJMFg4SklOVklCM3VlNVU2QTloOFFWdERZamo5QU5CQ0x5MGNoNnRXdmphNmFxSi1iTURuT1dGS1J4VU14WjE4RkdXYVk?oc=5",
+      "source": "마켓인",
+      "pubDate": "2026-12-06T02:08:13+00:00",
+      "description": "배터리株 부진 속 ESS 수주株 ‘들썩’…커지는 전력저장 시장 마켓인",
+      "category": "전력시장",
+      "priority": false
+    },
+    {
+      "id": "97a50567f5aa",
+      "title": "‘롤러코스터 겨울 날씨’ 예고…겨울철 전력수급 안정성 시험대 - 데일리한국",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4bmg3dmhfa2pHTGtxQjhBcjNwc19DSWxkbFMxamtIbXlYN2F3WFV0dlgtQTNrU1EwZXg1ek53dl9jQk5KRjBlbUo1QmVQRGRpSVVZeTVKa2tpQkJLNUFfc3BXNGtmSmJyWV82UVF0VdIBc0FVX3lxTFBOVWd6M00yVzVzNG9ULUVPakVuVWFQdG45S1J1VlZ1U1RSU2FvdjhaY29WNkdXVEROXzFUNG9YTTR2UWp5b1hsRW5fNnk3VXhDeFZnVmZfTVctdmtpMi0yVXpUUktTdXlIMzljSUlwZzhWWjQ?oc=5",
+      "source": "데일리한국",
+      "pubDate": "2026-12-06T02:00:00+00:00",
+      "description": "‘롤러코스터 겨울 날씨’ 예고…겨울철 전력수급 안정성 시험대 데일리한국",
+      "category": "전력시장",
+      "priority": false
+    },
+    {
+      "id": "44f7ff8ae7b4",
+      "title": "태양광·풍력 최적 조합으로 발전 변동성 절반…재생에너지 확대 해법 - 산경투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16MnVWMGdOemxRekc3aXh6SnlVdThid3JzRGVZRnZyNmpGV2ZmZG5VRkhseFJic0pBa2JqQ2x6X1FKc0dkVXczVmVxU294d0ZYSXRkZ2JlaTdabnM3SnF6Y2l2SDJYNldibmRSaXZIdlPSAXRBVV95cUxOR0poTmdScnVBSGcyQU1OaG05SWpSWVBrbk9qWVJQc3VOSFk2VWFfenFZZjAyZHliT3h6RkQ3RjRCclozSHlobDk5NV9XUUdqcjY5RGxMdFpVb2E3dXNXZkFhdW1RZ2JiQVBHcHNJZHU4UkhvLQ?oc=5",
+      "source": "산경투데이",
+      "pubDate": "2026-12-06T01:43:19+00:00",
+      "description": "태양광·풍력 최적 조합으로 발전 변동성 절반…재생에너지 확대 해법 산경투데이",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "f5dcb0666ba4",
+      "title": "슈나이더 일렉트릭, 가트너 ‘피지컬 AI 서비스 마켓 셰이퍼’ 재선정 - elec4",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uRkQwQU1jd0lLOG9GMmlpaU9OTmNZQXA3UlNpaHhlay1oSXdyZzNmTDNTVmJhdUVoUm5OZjNIWlp3Nm9TZ0VuSmpHbTNSOXFjUWxGcm44VVZiMHBYdUctRUhBeTBRODhTTE1wTW9R?oc=5",
+      "source": "elec4",
+      "pubDate": "2026-12-06T01:17:45+00:00",
+      "description": "슈나이더 일렉트릭, 가트너 ‘피지컬 AI 서비스 마켓 셰이퍼’ 재선정 elec4",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "dc0f55a9d688",
+      "title": "[KHARN칸] 슈나이더, 피지컬 AI시장 이끄는 기업 선정 - kharn.kr",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XZWxaeG9GVVlyY2xERXpOd2c5U0VITm5WbVFxMTlURW9JNmxyYi00NEMxZzAteXptMnlYTEFBcGEzbjNkRHdMY0w0a3FWWE4ya2ZKZXg1X3hoX2s?oc=5",
+      "source": "kharn.kr",
+      "pubDate": "2026-12-06T01:06:20+00:00",
+      "description": "[KHARN칸] 슈나이더, 피지컬 AI시장 이끄는 기업 선정 kharn.kr",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "38cd06055f7c",
+      "title": "EU 인버터 규제에 태양광·ESS 시스템 비용 최대 10% 상승 전망 - AI타임스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vQ1NEbmExSzkySkJPa3lsUTFhM0RGTDBpcHVqZ2h3UUFwTVJEcXJJV2ZSeE5GajhyamVTU2xvazFiMXNmNkxOdnFwa2JaSDREdjh3UXpiOGhaV3VCWlVvdlBIbXJIUEIyYUE?oc=5",
+      "source": "AI타임스",
+      "pubDate": "2026-12-06T00:15:00+00:00",
+      "description": "EU 인버터 규제에 태양광·ESS 시스템 비용 최대 10% 상승 전망 AI타임스",
+      "category": "ESS",
+      "priority": false
+    },
+    {
+      "id": "6696e66ca877",
+      "title": "[KHARN칸] AI DC 구축·운영 최적화 전략 세미나 개최 - kharn.kr",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VSjhJZ3V2YUZyRXM0UkZrd3IzajlCdmh1eUsteVBRSUhZOFVxUlN1bkp3U2J4dVZyQWRHVGhQcXVYZXpJQXNrc3lYM2g1WnlmS0ctd3liOXpoWmM?oc=5",
+      "source": "kharn.kr",
+      "pubDate": "2026-12-06T00:14:59+00:00",
+      "description": "[KHARN칸] AI DC 구축·운영 최적화 전략 세미나 개최 kharn.kr",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "a9fade4c306c",
+      "title": "[미래 산업] \"바다 위에 떠 있는 AI 발전소\"… 파도 힘으로 돌아가는 해상 데이터 센터가 온다. 오리건주 스타트업 '판탈라사(Panthalassa)' 개발… 길이 52m 로켓형 강철선, 워싱턴주 에버렛서 최종 출항 준비 - AI넷",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9ZV0EtVXVsUi1UeXFxVnV5MUI5TEstcjlzdC1VVEQ2V1FKeTA4ZW85dUVtanRPM29vRXpJeGpzcFQ?oc=5",
+      "source": "AI넷",
+      "pubDate": "2026-12-06T00:09:00+00:00",
+      "description": "[미래 산업] \"바다 위에 떠 있는 AI 발전소\"… 파도 힘으로 돌아가는 해상 데이터 센터가 온다. 오리건주 스타트업 '판탈라사(Panthalassa)' 개발… 길이 52m 로켓형 강철선, 워싱턴주 에버렛서 최종 출항 준비 AI넷",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "0d1f482b2cce",
+      "title": "[KHARN칸] [2026년을 관통한 뉴스들] AI DC 특별법, 제도기반 '첫발' - kharn.kr",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kUHZxMzB3WnNhWGpkY2RHeWJEcDgtMms5c0RzQWduaHQ3bVUxTzVPc1lQc01BaElWdlo2WkNTVk1uZHFmRld6LVB1S2NxVmRCWXREbFRaZWZOdFU?oc=5",
+      "source": "kharn.kr",
+      "pubDate": "2026-12-06T00:08:59+00:00",
+      "description": "[KHARN칸] [2026년을 관통한 뉴스들] AI DC 특별법, 제도기반 '첫발' kharn.kr",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "225d692fcf74",
+      "title": "“암반을 레이저로 녹여 뚫는다”… 시추 비용 95% 절감 장담하는 지열 스타트업 신생 스타트업 테라웨이브 에너지(TerraWave Energy), 레이저 구동 시추 장비 공개 - AI넷",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA0S2ZZOTYxaXloaUlUODF3cklvOW0ySGFYWlMtUHdRUTU1eXJuM2dNZldQNlROYmNKV3BwZzBNUDQ?oc=5",
+      "source": "AI넷",
+      "pubDate": "2026-12-06T00:07:00+00:00",
+      "description": "“암반을 레이저로 녹여 뚫는다”… 시추 비용 95% 절감 장담하는 지열 스타트업 신생 스타트업 테라웨이브 에너지(TerraWave Energy), 레이저 구동 시추 장비 공개 AI넷",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "59bca0a1ddbd",
+      "title": "마더스제약·인터엑스 등 4곳 청약…엔키화이트햇 상장[증시캘린더] - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX2tDaVViVGFiLVNLOVllcXBVTkdobHBlaV9KazUwMW93Mk8zWHhLOWFVWmdPZ2o1QklxLUVEWGZmQTE4d0RWVG9EMFhFSEx3NnFEOTRwRndrdEFQWDdvUHZrZHZQUjI4TUVLX1R2RFF5cXFMWVc1bHAwejVOMnVtZw?oc=5",
+      "source": "이데일리",
+      "pubDate": "2026-12-06T00:00:04+00:00",
+      "description": "마더스제약·인터엑스 등 4곳 청약…엔키화이트햇 상장[증시캘린더] 이데일리",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "a4481cdb31b7",
+      "title": "디트로이트, 자동차 기술의 새 고객 찾다 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaMnhoWFVCYlk4ZTNHYVR3aW1EZEFZWlRuUkFObGdSbzdiYm90bi04QmVXc3MyQjhVQUJnLWh4UFNjbi14YmhrNnlkTFJ3V0hiTjlGdjBqbHkwa1lGR0QydWtHLU5XX0tqQy1jRS1lTlJIZw?oc=5",
+      "source": "한겨레",
+      "pubDate": "2026-12-06T00:00:00+00:00",
+      "description": "디트로이트, 자동차 기술의 새 고객 찾다 한겨레",
+      "category": "ESS",
+      "priority": false
+    },
+    {
+      "id": "713f65f99a31",
+      "title": "[주간 산업 나침반] 삼성SDI 美 LFP ESS 첫 출하..K조선 연말 수주 훈풍·테슬라 독주 - 중앙이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83QTFEX0FPRHFWY3dLMGNVRDRhTGx3X3QyR2FiMV9FUnV3Smh0QVI2Q0xGa1RlRm13LUIteXhGQkYtRTlxa3ZZZEhwVXhXeFN4eXh0RVRKSEZpeVhNd2VLWHFiN2xPQndKYWVzU2JBMnNxdw?oc=5",
+      "source": "중앙이코노미뉴스",
+      "pubDate": "2026-12-06T00:00:00+00:00",
+      "description": "[주간 산업 나침반] 삼성SDI 美 LFP ESS 첫 출하..K조선 연말 수주 훈풍·테슬라 독주 중앙이코노미뉴스",
+      "category": "ESS",
+      "priority": false
+    },
+    {
+      "id": "a5804b7b30f5",
+      "title": "[2026유망중소기업대상] ㈜원세이버스, 실측 검증 앞세워 전력절감 기술 고도화 - 천지일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90VlcyRWEyMUNlQi1DeFhqb3A4Vm9sdzFWSzRvRDVQT24wN3hCSVl5MWR2UDl1U0VYZ2xlSUdMX1lPSDlXeDZsQlBpd0JzMGlEOFE4eXB1SFp0bUxxM0taNEhnS1B5X1hHcVE?oc=5",
+      "source": "천지일보",
+      "pubDate": "2026-12-05T23:33:33+00:00",
+      "description": "[2026유망중소기업대상] ㈜원세이버스, 실측 검증 앞세워 전력절감 기술 고도화 천지일보",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "6aab1ba16ef0",
+      "title": "[팩트체크] 태양광은 기후변화에 가장 유리한 에너지원이다? - 빠띠_팩트체크센터의 토론 | 내 손 안의 광장, 빠띠 - 캠페인즈",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16dFVaX3JUd2pJOWVXSkdvQzdzanE5bWhzNGIwdWQxZ0ZoaWhuN1g1SDhBazF2bUFBOUZReXgtOHZBRnE5WW1CbVJKQ0x5QQ?oc=5",
+      "source": "캠페인즈",
+      "pubDate": "2026-12-05T22:57:59+00:00",
+      "description": "[팩트체크] 태양광은 기후변화에 가장 유리한 에너지원이다? - 빠띠_팩트체크센터의 토론 | 내 손 안의 광장, 빠띠 캠페인즈",
+      "category": "전력시장",
+      "priority": false
+    },
+    {
+      "id": "46a0432567d7",
+      "title": "[리더십] 정승일 SK이노베이션 총괄사장, 전기화 승부수…정유 넘어 ’AI 전력망’으로 By FinancialPost - Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzemlqd3FOYmpkUlJRbWRlUV9qX2lkcWd5cGs5TWkxcXY5ajRjYkI4SWlMM21HTXYxVWVDM0JQYVVUc2h6YkQzc1Izd3lMeHh5UXlsWm5nZVNTTHhMNTVyeWdFZWZwMkpaVUw5WkVSeXY?oc=5",
+      "source": "Investing.com 한국어",
+      "pubDate": "2026-12-05T22:35:00+00:00",
+      "description": "[리더십] 정승일 SK이노베이션 총괄사장, 전기화 승부수…정유 넘어 ’AI 전력망’으로 By FinancialPost Investing.com 한국어",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "70b84e389d74",
+      "title": "K-GX 1000조원...탄소 감축 성적표 없는 녹색금융 - 뉴스펭귄",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9feFo4NkdYQS1EMWE2ZzFlSll6X2VvcVg1bWZIVDhScTRyQ003NlFRaDRwdkNCUjJJeWs5T2UzXzlkbXRiV3FuZDlaTVlVdFItUDdfUWFKWUZYTXZOa0Z2bWl0VEtobmNtYmZzSzNR0gFyQVVfeXFMTnl1el9RQk14c2xkTHhSSUd0U3lmYzhHak9XU0dsX0NoSG9mTUhNYW1UZGRXbXNhWlJtb3JjMWlkWW1BeDBFQjlXNHNTZ2oxN1VqNWI5M056WVE5R1Q1UXZuSEFRNTUySmg0WDR1ZjFTZUxn?oc=5",
+      "source": "뉴스펭귄",
+      "pubDate": "2026-12-05T21:53:53+00:00",
+      "description": "K-GX 1000조원...탄소 감축 성적표 없는 녹색금융 뉴스펭귄",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "2af13f47de24",
+      "title": "유럽 11개국 도매 전력가 72만 원 돌파…독일·폴란드 하루 새 100% 이상 급등 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmJUS0stUWllSG1KM25RVjNsSnZKZHR2QVdaUkJQejVYUWNEbUpfaVdLeVlsV0N4WVZzM3pKQ1FJQ1dmbC0zZWFyaGx2OVNpbmVMR0tzNmdLUHRrWjFHUXV2M1hmTkI5bmRudHBQUExuTy1SR3V0bUpqcTlERGNCZXF0Q3U?oc=5",
+      "source": "글로벌이코노믹",
+      "pubDate": "2026-12-05T21:44:08+00:00",
+      "description": "유럽 11개국 도매 전력가 72만 원 돌파…독일·폴란드 하루 새 100% 이상 급등 글로벌이코노믹",
+      "category": "전력시장",
+      "priority": false
+    },
+    {
+      "id": "188265645899",
+      "title": "[4th 리포트] AI 시대, 전력 인프라가 국가 경쟁력을 좌우한다 - 포쓰저널",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wV3pfQWNqeFBGNWdGTGdGaVR3R1d2VWc1dExWTnZmRzdiVUJhT2hnSGoxT210SnRXbDhpbldSdVZYMzRCYy1fOUthb00yNTAtQy1HVmgtdXpobTJsZ0I0Q052UnU?oc=5",
+      "source": "포쓰저널",
+      "pubDate": "2026-12-05T21:00:00+00:00",
+      "description": "[4th 리포트] AI 시대, 전력 인프라가 국가 경쟁력을 좌우한다 포쓰저널",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "77ae932cd58f",
+      "title": "반도체 산업 성장에 전력 수요 급증…원전 부활나선 대만 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nWW56SWhHdm5WQmxmVG93MzVVSmNiMXpJMmZSWnU2SHI1ZnMwVllLdktzZVItMzFoU2FnRTEzalpmYzhkWGQ5RmlBVzlhN0VDNEdfVUJSa1dDMXlYVTUyNnp6QlVYTmRxcTlBa0V30gFuQVVfeXFMT2dZbnpJaEd2blZCbGZUb3czNVVKY2IxekkyZlJadTZIcjVmczBWWUt2S3NlUi0zMWhTYWdFMTNqWmZjOGRYZDlGaUFXOWE3RUM0R19VQlJrV0MxeVhVNTI2enpCVVhOZHFxOUFrRXc?oc=5",
+      "source": "머니투데이",
+      "pubDate": "2026-12-05T21:00:00+00:00",
+      "description": "반도체 산업 성장에 전력 수요 급증…원전 부활나선 대만 머니투데이",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "295029e98f62",
+      "title": "멜로니, 25억유로 전기요금 대책 준비 - 토큰포스트",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pWWFXMzgtUlB1cXp6RmRxX3ltdUVSYlcyRWVyTndQa092WkRheGRoazFWY0RlRjJlSlhMNDlyWUpBWWlnNWYtUWNJdnMxWFdhRFNva3NzRzk4MGvSAVtBVV95cUxOaVlhVzM4LVJQdXF6ekZkcV95bXVFUmJXMkVlck53UGtPdlpEYXhkaGsxVmNEZUYyZUpYTDQ5cllKQVlpZzVmLVFjSXZzMVhXYURTb2tzc0c5ODBr?oc=5",
+      "source": "토큰포스트",
+      "pubDate": "2026-12-05T20:51:28+00:00",
+      "description": "멜로니, 25억유로 전기요금 대책 준비 토큰포스트",
+      "category": "전기요금",
+      "priority": false
+    },
+    {
+      "id": "d5a2095318cf",
+      "title": "인공지능 개발은 녹색 성장이라는 목표와 연관되어 있다. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KSlRjTEhMampPdDVFdkszRkdZdTU3MS1xSUVleXZGSGgzVHlSRTdfTExZYXRlSEcwUWlDU2RnSHJUczlhekJhV1I5U3pSS3lGRk9DZTdKWlBRZHhUYkJWeXFHcTlSd1o1dXNRMHlXOC0wQWhnR0xGNnNodUQ4QQ?oc=5",
+      "source": "Vietnam.vn",
+      "pubDate": "2026-12-05T17:11:49+00:00",
+      "description": "인공지능 개발은 녹색 성장이라는 목표와 연관되어 있다. Vietnam.vn",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "ee1782efa198",
+      "title": "캐나다, 2030 온실가스 감축 목표 달성 실패 공식 인정…원전 확대·전력 2배 ‘기후 현실주의’로 선회 - 독립신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QcW5pdklQUElDN3NIcjRsOXg0MXUwc0swWjlHVDBxcE5tM0VfY0lMTGJtb1ViTS1JTE1FOE9kWG9ZZkpGRWxQNWg5ZGRLNnp0VVNucUtwZ2JQM1NTeDJMbVJpdkM3b2dsZ2xR?oc=5",
+      "source": "독립신문",
+      "pubDate": "2026-12-05T17:08:12+00:00",
+      "description": "캐나다, 2030 온실가스 감축 목표 달성 실패 공식 인정…원전 확대·전력 2배 ‘기후 현실주의’로 선회 독립신문",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "dc5234071d41",
+      "title": "PJM 경매, 데이터센터 수요 반영 시 50억~100억달러 추산 - 토큰포스트",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WajdlMlZjU1laN2syMVlJZHNRMTgtOGhMRzBwRjhKYUVXQ0xBbW03VXNfeFNHUElKVVNENjhSb2szUFp6RldtTkNJS0t6a1BGVEc2cHRn0gFWQVVfeXFMTlZqN2UyVmNTWVo3azIxWUlkc1ExOC04aExHMHBGOEphRVdDTEFtbTdVc194U0dQSUpVU0Q2OFJvazNQWnpGV21OQ0lLS3prUEZURzZwdGc?oc=5",
+      "source": "토큰포스트",
+      "pubDate": "2026-12-05T16:41:03+00:00",
+      "description": "PJM 경매, 데이터센터 수요 반영 시 50억~100억달러 추산 토큰포스트",
+      "category": "전기요금",
+      "priority": false
+    },
+    {
+      "id": "ec8f0098bf24",
+      "title": "일주일 새 30% 가까이 뛰더니 하루 만에 10% 급락…美서 법까지 바뀌었는데 전력주는 왜 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lc0VEOENSN1RyN1RpczJtZWU4Nm4wSUpSNjc5aHd3MjJNWWNRQjc4SGtxOXNrX3BjU2VPRGlLQTZ4UzVDZ2syQ0FjYnZFZzVBN3Y3TDFjUlpfSGljbWYyZG5CaXhpLTcxd3Z3TA?oc=5",
+      "source": "데일리25",
+      "pubDate": "2026-12-05T15:05:00+00:00",
+      "description": "일주일 새 30% 가까이 뛰더니 하루 만에 10% 급락…美서 법까지 바뀌었는데 전력주는 왜 데일리25",
+      "category": "AI",
+      "priority": false
+    },
+    {
+      "id": "0a823a295fae",
+      "title": "중국의 아이러니, 탄소배출도 신재생에너지도 세계 1위 - OBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XbjlReDVxbU82MHVGczU1bXJoQ19YXzBJNXA4TlF1aG45TmJvT2oxWGx6djViSlk4ODVKeWFBZTk2UkoxeDlpbHR4c3V3ODVCLWJXVEpPcktqd29IdjR6MDVQNGJMbERPaHc?oc=5",
+      "source": "OBC 뉴스",
+      "pubDate": "2026-12-05T14:09:47+00:00",
+      "description": "중국의 아이러니, 탄소배출도 신재생에너지도 세계 1위 OBC 뉴스",
+      "category": "전력시장",
+      "priority": false
+    },
+    {
       "id": "0960a4f7fd90",
-      "title": "25조 원 쏟고도 원전·SMR은 뒷전… 해마다 불어나는 보조금에 미래 투자 여력 잠식 우려 - www.ainews1.co.kr",
+      "title": "25조 원 쏟고도 원전·SMR은 뒷전… 해마다 불어나는 보조금에 미래 투자 여력 잠식 우려 - 독립신문",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uV3VmOUpRLXh0dGlXSXlERVhxOFlCUlBydUxpYXY0MnZrQVhsZjk3VUdmZDVsSXAtcFdvcVFzdlEyOFlaZTJ0dGU0Qm4tbm5kVmo1cERnR2F3TXgyRlRJWE1WcTZHQkY5cU53?oc=5",
-      "source": "www.ainews1.co.kr",
+      "source": "독립신문",
       "pubDate": "2026-12-05T13:40:45+00:00",
-      "description": "25조 원 쏟고도 원전·SMR은 뒷전… 해마다 불어나는 보조금에 미래 투자 여력 잠식 우려 www.ainews1.co.kr",
+      "description": "25조 원 쏟고도 원전·SMR은 뒷전… 해마다 불어나는 보조금에 미래 투자 여력 잠식 우려 독립신문",
       "category": "AI",
       "priority": false
     },
@@ -53,23 +343,13 @@
       "priority": false
     },
     {
-      "id": "7486605d0843",
-      "title": "LS일렉트릭, 제63회 무역의 날 '10억불 수출탑' 수상 - 마일드경제",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04Q194aU5wZTUxX20xZnQzakQ1aFotSE1MbThSdkNrako0bjYtT0Q3RjQ1Y0pnWFJQQ0Q4YzVqRkNfWWtBNVVOSmJGcDd0MU5teGlZdlVkQVFXcU5QTkVKTG9MWVlhNF9WU2Z3?oc=5",
-      "source": "마일드경제",
-      "pubDate": "2026-12-05T11:34:50+00:00",
-      "description": "LS일렉트릭, 제63회 무역의 날 '10억불 수출탑' 수상 마일드경제",
+      "id": "d640a8969ff2",
+      "title": "삼성운용, 'AI전력핵심설비' 일주일 수익률 48%…국내 ETF 1위 올라 - AP신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6VUJFQTRHbWNSeUNieklKS1RoWTVESHozVlpxMENkZ0tibXVrb29OTnFSYWxHQnhLS0RRY0I2dVpRS0NLODhDMVZWdFpMTWpHS2pKdTNpTlVqV0kxZ1NSTmljZE9laWcw0gFsQVVfeXFMUGVMRGtUVDBPM1RmYlk4TVBJX3NXOUItYV9GTVFLMm9zVkdxSUQ2amx4OWhzeUZkZVctd25PUlY5TUxfMkxCaFJ1WjdMYVBKREZmLS1FYk9NVXB5NXJfakRVZmx6MHV2ZFNCd21o?oc=5",
+      "source": "AP신문",
+      "pubDate": "2026-12-05T10:32:31+00:00",
+      "description": "삼성운용, 'AI전력핵심설비' 일주일 수익률 48%…국내 ETF 1위 올라 AP신문",
       "category": "전력시장",
-      "priority": false
-    },
-    {
-      "id": "15695982a6ae",
-      "title": "[트럼프, 초당적 허가법 개정안 서명…데이터센터·스타트업 판도 바뀐다] 모든 단계에서 예측 가능한 허가 경로 덕분에 태양광 기업들은 자신 있게 투자하고 건설할 수 있어, 전력망에 꼭 필요한 - AI넷",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE12OW5kNzBxOWdackxkTXVIN1ZmdmN6MzJFYU5OYmF6cE9qZDNnVHpaVnREci1iNEt2LXpPSUJZajg?oc=5",
-      "source": "AI넷",
-      "pubDate": "2026-12-05T11:29:29+00:00",
-      "description": "[트럼프, 초당적 허가법 개정안 서명…데이터센터·스타트업 판도 바뀐다] 모든 단계에서 예측 가능한 허가 경로 덕분에 태양광 기업들은 자신 있게 투자하고 건설할 수 있어, 전력망에 꼭 필요한 AI넷",
-      "category": "AI",
       "priority": false
     },
     {
@@ -79,16 +359,6 @@
       "source": "독립신문",
       "pubDate": "2026-12-05T09:45:35+00:00",
       "description": "[시론] COP31 결렬이 던진 경고… 한국 에너지 정책, 이제 ‘기후 현실주의’로 전환해야 독립신문",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "e964d10eb061",
-      "title": "페르보 에너지, 2호 지열 설비 시험 전력 공급 - 토큰포스트",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mcFdsM2VUc2N6Yk1LMGI5Um9ialpONlQ0bGZaa0RIemg1bWQ1ODExaFZpc2RLd3U1NEg5UUE5eXdsY0FjN3B6UVBBdU9iOWRfMlA3aUo2QdIBXEFVX3lxTFBYdWRxWUVyNTk0RmRYcGdoQW9ScG1sSl9IRDBiMENJN29hZHU0c2JKZ3pVNEIwNHFQQVRrQzY1bWhRUWFhem1vUDdwTUhPWlg3VzBUUlJfQ3V1LVg5?oc=5",
-      "source": "토큰포스트",
-      "pubDate": "2026-12-05T09:00:30+00:00",
-      "description": "페르보 에너지, 2호 지열 설비 시험 전력 공급 토큰포스트",
       "category": "AI",
       "priority": false
     },
@@ -133,32 +403,12 @@
       "priority": false
     },
     {
-      "id": "54f535d259f8",
-      "title": "주민 소유 발전소 452MW…영국 지역에너지가 울산에 던지는 과제 - 울산저널i",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9paWVTWTF4bG5VWHh3MHRRT3pZelRRcUROcW9sZ2Z0QVBaOG4wV2IwM3JQUVkxYnhzMEJER1ZQeU9MM3hjR0RqZGEzWUl1YXNXNVNZbUJuSlZFUVVabjN4T3MtcjVFdTJ3dXFrMmNXMjU3b1U?oc=5",
-      "source": "울산저널i",
-      "pubDate": "2026-12-05T06:28:07+00:00",
-      "description": "주민 소유 발전소 452MW…영국 지역에너지가 울산에 던지는 과제 울산저널i",
-      "category": "전력시장",
-      "priority": false
-    },
-    {
-      "id": "6aab1ba16ef0",
-      "title": "[팩트체크] 태양광은 기후변화에 가장 유리한 에너지원이다? - 빠띠_팩트체크센터의 토론 | 내 손 안의 광장, 빠띠 - 캠페인즈",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16dFVaX3JUd2pJOWVXSkdvQzdzanE5bWhzNGIwdWQxZ0ZoaWhuN1g1SDhBazF2bUFBOUZReXgtOHZBRnE5WW1CbVJKQ0x5QQ?oc=5",
-      "source": "캠페인즈",
-      "pubDate": "2026-12-05T05:58:46+00:00",
-      "description": "[팩트체크] 태양광은 기후변화에 가장 유리한 에너지원이다? - 빠띠_팩트체크센터의 토론 | 내 손 안의 광장, 빠띠 캠페인즈",
-      "category": "전력시장",
-      "priority": false
-    },
-    {
-      "id": "3d03b5d6be3f",
-      "title": "EVN은 전력 부문의 전략적 기술을 습득하는 것을 목표로 합니다. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3h0OUctLWNFb0pxR1VYaVcxVTRLX29EcmFaRmFfSkQyN2dnSVdRYzZZeXlXRGtjWHgwMmN1V2ZQdEN1a241N1pjWWVWU2R5ZE5wcGFoMVFoTHpFaXR4aXptc0VnRVJUN05aa0lFbWF5UExmQ1djQ1dfQWx2TVppUWM4bnJNbDF3ZnMwdzF5LUk?oc=5",
-      "source": "Vietnam.vn",
-      "pubDate": "2026-12-05T05:49:20+00:00",
-      "description": "EVN은 전력 부문의 전략적 기술을 습득하는 것을 목표로 합니다. Vietnam.vn",
+      "id": "e328d0ed7220",
+      "title": "2026년 2월 11일(수) 주요기사 - 국가기후위기대응위원회",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVHBXVFNPcFJzSGpBSjR4YzQ1WkEyUWZmV0dxU0FLQXlKTlFvc0ZYc01WQTh4RWJtaTdQMmVFNHo2SDExOFJJOWtOQlRLVzNfcFFlT05Ed2hPYktzZVRnX29MT1NlMXJBbDdHdTFFdHRYdUlnbGFlN0JpWnptMFZqRHNhcmR5WTBsSFRmbzlmOWoxanVpQXF6eXJLM1F3cTBSOUZmYmNxOHFBSkM5R3ZtMlpSRDA3dGZZdHRWLWJWMzVxSXBfanlLREpJMnNFTlg0cHdIQkZxTU9vRWZh?oc=5",
+      "source": "국가기후위기대응위원회",
+      "pubDate": "2026-12-05T05:13:40+00:00",
+      "description": "2026년 2월 11일(수) 주요기사 국가기후위기대응위원회",
       "category": "AI",
       "priority": false
     },
@@ -173,6 +423,26 @@
       "priority": false
     },
     {
+      "id": "4228500e8c60",
+      "title": "LS일렉트릭, 제63회 무역의 날 ‘10억불 수출탑’ 수상 - 인천타임스",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWSEFCczladjZQY3RoQzhvTDYyUm1MZHNEVEdLWDI4LUFUalk2bHRNdU5HeUk5cFhHTGRxbGNoc2p3cVNZckhwSXpoWUdLMmtLNkVKM3lB?oc=5",
+      "source": "인천타임스",
+      "pubDate": "2026-12-05T04:31:58+00:00",
+      "description": "LS일렉트릭, 제63회 무역의 날 ‘10억불 수출탑’ 수상 인천타임스",
+      "category": "전력시장",
+      "priority": false
+    },
+    {
+      "id": "e48f80d8412c",
+      "title": "프랑스, AI 전력 수요 대응 위해 신규 EPR 원자로 8기 계획 - 뉴스 및 통계 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDJKU1ZETnlCWFVGVWFsV014ZWRIODJmRDJCSk5jMHV1MTBUX0pkdWNfVUtRUm10WVRIQ1lUMmpfUzhBeXBMWGJ0OU14LWRpd0VxOVFnYnQ3eGdzTlVFOGVLcWk4WmVPRXdvUC1jWVg3N2t1akdQZ2RzX0E3OHVVV3hTX0FoWFlmZmN4LUVWVkwxNDRvT3BrYkVCcUw4eW0wb2FkdThLZ0M3MGJPOUE?oc=5",
+      "source": "IndexBox",
+      "pubDate": "2026-12-05T04:20:27+00:00",
+      "description": "프랑스, AI 전력 수요 대응 위해 신규 EPR 원자로 8기 계획 - 뉴스 및 통계 IndexBox",
+      "category": "AI",
+      "priority": false
+    },
+    {
       "id": "0c08c7153b04",
       "title": "[데이터센터 REPORT ④ ] 빅테크 4대 기업의 데이터센터 전쟁…AI 패권은 누가 차지할 것인가 - https://www.climatepol.com/",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xX0FSRDdaUF93QWJ3cmJZanVLN2Y4Y3o1VEt2UGxHOTZuT3NCc1EzT1pyR1BlYzZOby02c3hBeldiYTdWN3BfVmJXTi1ydGNZMTVreGJhSzhndmJ2N2dHa1BZV2J4NmFUek1KVQ?oc=5",
@@ -180,306 +450,6 @@
       "pubDate": "2026-12-05T04:08:16+00:00",
       "description": "[데이터센터 REPORT ④ ] 빅테크 4대 기업의 데이터센터 전쟁…AI 패권은 누가 차지할 것인가 https://www.climatepol.com/",
       "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "4bbc2e3e4950",
-      "title": "[데이터센터 REPORT ③] AI가 바꿔놓은 데이터센터의 경제학 - https://www.climatepol.com/",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmTWdWQ0ltZlJoQ2k1Q1Z3aDlTRG5pMjZzN0FQaVhpVGQ0cVhwcmJ4dnljYjZJRmhfQ01NdzlBMTNaWmZENGNualBEQ0FwTEtZcUw4S2w3eHJ3OVJIS0hURWx5VkVoZFNWMW9Zcw?oc=5",
-      "source": "https://www.climatepol.com/",
-      "pubDate": "2026-12-05T03:26:14+00:00",
-      "description": "[데이터센터 REPORT ③] AI가 바꿔놓은 데이터센터의 경제학 https://www.climatepol.com/",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "6548769d8e24",
-      "title": "프랑스, 신규 원전 8기 추가 건설 추진…마크롱 “AI 시대 원자력이 경쟁력” - 독립신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBMkRlTm15emlSRnJWenJGc09oaVo3NnhhbW5DVC1LM041S1JYV1l0UG1oYmROTDk2UzdfUWVaX1hYT3l0ektPWHk3aDZnNG90ZExXU3BPellkRDZUSDJfUzdKN1o4OU1CTlNR?oc=5",
-      "source": "독립신문",
-      "pubDate": "2026-12-05T03:18:20+00:00",
-      "description": "프랑스, 신규 원전 8기 추가 건설 추진…마크롱 “AI 시대 원자력이 경쟁력” 독립신문",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "700c29830811",
-      "title": "케이씨, 태양광 전력 도입 확대해 제조원가 절감 추진 - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVl0SWtaeXA1MWJWVWpLa2YzWUN2SENQNjZvQkpPYkVQYWJyRUFxb3Q0UjdPNkJRQ1Q0bjAzajJfbFVXLWQ1RXhoN2c2T1JxdkR5RnY3Z3RhV2plaUhhYmhPdmZnNjJvQW9FNnRxRFdMRl9hVW1XVVdrSFdSLUJ4a1dHSTZsNWE4V1NwUnQwaw?oc=5",
-      "source": "Traders Union",
-      "pubDate": "2026-12-05T02:07:31+00:00",
-      "description": "케이씨, 태양광 전력 도입 확대해 제조원가 절감 추진 Traders Union",
-      "category": "전력시장",
-      "priority": false
-    },
-    {
-      "id": "8cfb57251524",
-      "title": "美 인프라 규제 완화…한국 전력·반도체 투자 분수령 - 스페셜경제",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00b0stTENNNW9vLWFlbnp2T3E4NVZGcmMzZnNMRl9jSFhZYy0tbUhlNHBjajlIcDIySlNVTWhrTTNIVENJVDRUSzlUUHdscGtJNUptbU9GODEzdFBrUWd0RVJzWUx3ZDZ6VFFBZQ?oc=5",
-      "source": "스페셜경제",
-      "pubDate": "2026-12-05T01:52:16+00:00",
-      "description": "美 인프라 규제 완화…한국 전력·반도체 투자 분수령 스페셜경제",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "f26d68ee8c75",
-      "title": "삼성SDI 한·미 ESS 수주 확대…국내 입찰 63% 확보 - 자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mbXlrUnVoSFc1dGpVeEtBTlpHRzFpb0VTQjlOUE1GNUQzQWg1NElwZVp1YkhmUG8wTUZDbWZLb0ZnbGxnUUU1QW9zQlpfVXBwS1F2enE0NU5BbkdSMUVRT0JhWDBzRVU?oc=5",
-      "source": "자본시장뉴스",
-      "pubDate": "2026-12-05T00:30:00+00:00",
-      "description": "삼성SDI 한·미 ESS 수주 확대…국내 입찰 63% 확보 자본시장뉴스",
-      "category": "ESS",
-      "priority": false
-    },
-    {
-      "id": "80301e91a8db",
-      "title": "전기차 배터리, 수명 넘어 공장·데이터센터로 제2 전성기 - 더구루",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZWldmc2Fub2h4cG1CYVlWR096X1RqOHYzNVpSeE5jQjRVd3ZEaDJ5RUdrSTZlN3RNZHlNUUQ2YWZVXzBQNWtYVEx2UnRQZDIzS1BzcVhTcE13czlWNlE?oc=5",
-      "source": "더구루",
-      "pubDate": "2026-12-05T00:29:11+00:00",
-      "description": "전기차 배터리, 수명 넘어 공장·데이터센터로 제2 전성기 더구루",
-      "category": "ESS",
-      "priority": false
-    },
-    {
-      "id": "78d9f993c6a8",
-      "title": "산업용 지역 전기요금제 - 국가기후위기대응위원회",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYkYwamsxWjZ4ano0VHdibjdhcTJjdzRVN1U1WjZjMklYSl9rRWhRNHFkT2pGZ3BTTEZuZ21JcWxKWDMwMWswUHNGdTAzUkZMWngwT1E5b0VRSkdFaEJaamVoXzRnQXhmQWw4Mk1FSXpQczdGNHdHTmlXYmthbHRMYmp0OUFhdldUMFdTNlZCLTJ2R1pOU3Z5MkM3WmliY01SbmhjVDU3NGVNVW5rQ0t1VVQ0Zl9LQUczeGg1U3lnTldUeE54ZE1BQllGV28yT1N6Y2l4OHhR?oc=5",
-      "source": "국가기후위기대응위원회",
-      "pubDate": "2026-12-05T00:12:55+00:00",
-      "description": "산업용 지역 전기요금제 국가기후위기대응위원회",
-      "category": "전기요금",
-      "priority": false
-    },
-    {
-      "id": "977fadca94a6",
-      "title": "배터리 핵심 소재 내재화…보백씨엔에스, 구미 고용 두 배로 - 오늘경제",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JLWpNMktjWS14RmVRcVNhY2xneUtMelYwME0tWHFyYVNDQWVHb0FDNFdrcnVRdW40YkQ4bVRmZzdSNGpROFBOekQwd2pUczVNVHhOS0JHNFByWW16WnhDVTNkSXVsVTQwV2FUUUtfd1h0ck0?oc=5",
-      "source": "오늘경제",
-      "pubDate": "2026-12-04T23:45:35+00:00",
-      "description": "배터리 핵심 소재 내재화…보백씨엔에스, 구미 고용 두 배로 오늘경제",
-      "category": "ESS",
-      "priority": false
-    },
-    {
-      "id": "e2a99f3a886c",
-      "title": "[2026 유통총수 경영결산] 에너지로 벌고 AI에 베팅…GS 허태수, '유통·신사업' 승부 - 스트레이트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52VWtHOGl6RFFERjVJSWNTaFZ1ZmtWRWEzXzBFOThKOVdQS19TYzBYYUI3VXlvaVJ3a1JUa3RmQmhOVXN5dnczdUNvTXRPcUx0dFVuWHNNQ1FmaHN4c1FvTmt5OGZUT3JBYmN1dHdpcTh2aGVXaFV30gF3QVVfeXFMTnZVa0c4aXpEUURGNUlJY1NoVnVma1ZFYTNfMEU5OEo5V1BLX1NjMFhhQjdVeW9pUndrUlRrdGZCaE5Vc3l2dzN1Q29NdE9xTHR0VW5Yc01DUWZoc3hzUW9Oa3k4ZlRPckFiY3V0d2lxOHZoZVdoVXc?oc=5",
-      "source": "스트레이트뉴스",
-      "pubDate": "2026-12-04T23:23:43+00:00",
-      "description": "[2026 유통총수 경영결산] 에너지로 벌고 AI에 베팅…GS 허태수, '유통·신사업' 승부 스트레이트뉴스",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "f4511bfe7bc0",
-      "title": "ESS로 살아나는 K배터리…美 보조금 빼도 돈 벌까 - IT조선",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQk54NG5xWTlFZE9rUFk1czdlcXV2MVBUM1BPNEVZMnRTWHI2NUszRmI1aWdTSFdTVF96VHJ2eW43OHFROWVRSkFWR0hMTjVVNVp3NlhWeWM1X21ud3FZZW01X3AxeEl0VzNVZGJxbmbSAXRBVV95cUxQSVAxQjM4aXYzbG5zUzRlM1IzRjI0TEwtNktJVlFzdzRTc1dkaGhQbWhpSjU4TklGbC1pd2VtcG8yRVRIb2VWdXg1VHVNQWFvWEttMGFBb3A3OUZvak9WdDg1TS1EUUllbHlfTWZMNEJuQ0wtaw?oc=5",
-      "source": "IT조선",
-      "pubDate": "2026-12-04T23:00:00+00:00",
-      "description": "ESS로 살아나는 K배터리…美 보조금 빼도 돈 벌까 IT조선",
-      "category": "ESS",
-      "priority": false
-    },
-    {
-      "id": "ff60eb3798a7",
-      "title": "전기산업, 국가 전략산업으로 도약… ‘K-일렉트릭’ 초격차 경쟁력 확보 나선다 - 에너지데일리",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TdTY4SGtNRDdrMFh3VHo5RjBfR2RJTl9KTGVMdTg0UEJ4T1F5cHQwR2Q4OG9FbE10RlZHVGRfdWsxWkxvOXY3MzJxdjNPYzljWXRsX05Gb09XVkFvYVVONG1UNExWQm9icko0akppempWdw?oc=5",
-      "source": "에너지데일리",
-      "pubDate": "2026-12-04T22:39:07+00:00",
-      "description": "전기산업, 국가 전략산업으로 도약… ‘K-일렉트릭’ 초격차 경쟁력 확보 나선다 에너지데일리",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "8c1daca2889f",
-      "title": "영국 내셔널 그리드 전력 연계선, 최근 3년 반 동안 소비자에게 4억 파운드 환원 - https://www.2news.co.kr/",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93QmFkUElZSm9HM2RhTkFUeHpWQUlFc1JuX0Z2b25XM25wTFk3Y3NsdlVDREd3OHdLaGN0RElqd1A3MUlXUVJHMkdxN2dwNk12YmhsWVlLYjRJUXo1UXpvTnpPYVlTOXND?oc=5",
-      "source": "https://www.2news.co.kr/",
-      "pubDate": "2026-12-04T22:12:24+00:00",
-      "description": "영국 내셔널 그리드 전력 연계선, 최근 3년 반 동안 소비자에게 4억 파운드 환원 https://www.2news.co.kr/",
-      "category": "전력시장",
-      "priority": false
-    },
-    {
-      "id": "0cdc6a77061c",
-      "title": "美 관세·최저수입가 부담에도…中 견제 효과 주목하는 韓 태양광 - 기후에너지데이터뱅크",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wc240b1FxYm5RZEpXYU5DZWRIMGpzdGxfWV9TT21rUTZsSWoxS1Y5SkFQZVBVdjJpdXBsdEViUlNHSEpkSUZhU3laR2xKVUZYTmd0VllNNjRCNGNsREE?oc=5",
-      "source": "기후에너지데이터뱅크",
-      "pubDate": "2026-12-04T22:10:02+00:00",
-      "description": "美 관세·최저수입가 부담에도…中 견제 효과 주목하는 韓 태양광 기후에너지데이터뱅크",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "dafc8af47724",
-      "title": "삼성운용, AI전력핵심설비 ETF 주간 수익률 48%…전체 1위 - FETV",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsdnE2c1g0MlNDaDg3Y2s3OW9KcXFEUlpTMkpRVzJkTlRzeTRNajlwSTdqZk1CNnZqRVBPT1JnYk9RUVF5RUpoWEVaVEV5a2xSem9JUUYxSlRjUzNNaFl2eVVXQ0k3LVhJ?oc=5",
-      "source": "FETV",
-      "pubDate": "2026-12-04T22:00:00+00:00",
-      "description": "삼성운용, AI전력핵심설비 ETF 주간 수익률 48%…전체 1위 FETV",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "4c2a688a2862",
-      "title": "\"간만에 달린다\" 주가 30% 뛰었는데...급제동? 다음주 변수는[김근희의 증시랩업] - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13ZFI4T2F1SWxaWHZOVFlBTE8tTGVYRGVWbHpFUk9OYWxKWTg1clo1M3BMNlFmU1JWLUJCQnE0X1RWMHEtc0RmY0Z1bS1yTUJ2SzNkNThBTm9TakMtX3VxMTItZTF6ZEFj0gFuQVVfeXFMTS1XUWx4cDJlTDdsRGNsRU5RTGhTOVB5aFA2ZUp1SnJ5RUNQMXdmal9TR2pCSkFoR0hMeHB1NTRubVBaZEgyZ3h0YTBFaGVIWk5oNHFXRW9MQkRkWnFCLUNTbmdDQ2VqMTRDYmhoT0E?oc=5",
-      "source": "머니투데이",
-      "pubDate": "2026-12-04T21:41:00+00:00",
-      "description": "\"간만에 달린다\" 주가 30% 뛰었는데...급제동? 다음주 변수는[김근희의 증시랩업] 머니투데이",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "c7853e860a6c",
-      "title": "LG에너지솔루션 캐나다 자회사, 제롬 최 CEO 발탁…ESS 정조준 - 한국신용신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pVkdPYzkxNUs4M1ZzdGZHRkxjRWViYW0wU3VlbWdvWEl3LWdyM25LU2ZxME9uMUszb0tVVHdQaUJQNzloci1JN2ZtMmdwdlVaRXE2VTdZdkIyR25FRW5idFBkalVUZ1ZPT0Q4?oc=5",
-      "source": "한국신용신문",
-      "pubDate": "2026-12-04T21:21:00+00:00",
-      "description": "LG에너지솔루션 캐나다 자회사, 제롬 최 CEO 발탁…ESS 정조준 한국신용신문",
-      "category": "ESS",
-      "priority": false
-    },
-    {
-      "id": "ec02c9e3a9b9",
-      "title": "토토 구인 기본 판정과 추가 판정 - https://pokrovtz.ru/",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTFk4UUkzdmV6WnctRDNhaU5lTzdHWnJjZTBrX3kxeHpaN2V1T1pUTlM0MG1hZ0tPRlUyUFZvZThITWVEb0pXVDJfeWRiUTJMcW54bm9zM3VzOGhjR2pDSE1RZmZrbjlCSk1VeDZhcUxrYVhFSVNodDNQTlVGYnlicHpqZw?oc=5",
-      "source": "https://pokrovtz.ru/",
-      "pubDate": "2026-12-04T21:03:46+00:00",
-      "description": "토토 구인 기본 판정과 추가 판정 https://pokrovtz.ru/",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "85d1d7c0971c",
-      "title": "‘소금 배터리’ 힘 싣는 LG엔솔…LFP 가격 장벽 넘을까 - 쿠키뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hNmlYQlNJdFBabDFjd3RkdEtEaHEzU3V4RmEyMlM0LTVIMUZ2OHVMYjluUlNxU1VhNjhrWTh0d3FLRUtfVE5taEpIejFVS3ljNm1nSllNUFFCdzhhSUpzZEpXZw?oc=5",
-      "source": "쿠키뉴스",
-      "pubDate": "2026-12-04T21:00:11+00:00",
-      "description": "‘소금 배터리’ 힘 싣는 LG엔솔…LFP 가격 장벽 넘을까 쿠키뉴스",
-      "category": "ESS",
-      "priority": false
-    },
-    {
-      "id": "6a5016196941",
-      "title": "파도로 돌리는 AI 데이터센터…한화, 美 스타트업 투자 주도 - KPI뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wTHo0bU05U1o2eHp3Mm1iZG5tSHJ6RXdXVDJ1ekVTUUdlRWJBVEJxM2hMZzlCWDJLUERMNmU0T1FwMF9FQkk3ZGZlU3BIVlJXMXRj0gFTQVVfeXFMT3BMejRtTTlTWjZ4encybWJkbm1IcnpFd1dUMnV6RVNRR2VFYkFUQnEzaExnOUJYMktQREw2ZTRPUXAwX0VCSTdkZmVTcEhWUlcxdGM?oc=5",
-      "source": "KPI뉴스",
-      "pubDate": "2026-12-04T20:44:50+00:00",
-      "description": "파도로 돌리는 AI 데이터센터…한화, 美 스타트업 투자 주도 KPI뉴스",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "f74698322124",
-      "title": "[美특징주]블룸에너지, AI 데이터센터 투자 둔화 우려…주가 5%↓ - 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd2pkcURDclkya1VuOWo5d1RyLUl2RXFDaFpWYlUwTXowSFdWbjhJTXAxUG9TVHIzRFVoM3pYWVZMV0M2enBPMVdPU295TVhGMWJ5elBJMFREYWJPN3REMnFTY29wT1hhaFRldWNHbTJDM2RmMGxvQmdlZENVU2pleA?oc=5",
-      "source": "이데일리",
-      "pubDate": "2026-12-04T20:44:12+00:00",
-      "description": "[美특징주]블룸에너지, AI 데이터센터 투자 둔화 우려…주가 5%↓ 이데일리",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "172aaf9138f7",
-      "title": "Constellation Energy Corp (CEG) 주식 움직였습니다 하락 5.25%에 12월4일: 변동을 뒷받침하는 사실 - TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkIwNFVxYWM2SVBUU212QVhKcW5CVVJBRzNQaUhRUEszVXVGc3JNakd6NENZc2ZtZ2hiWFN6Q2VrZzkwbGZ2ZHYzekhsR0EwM0tWOExXcThoaG5HTVh2eFYyMnFITjhHUVJYSVdvb1NVUk05c2M0ZmM3Sm14UDVHRGJfSl9WR0IxdTRBbk5B?oc=5",
-      "source": "TradingKey",
-      "pubDate": "2026-12-04T20:17:11+00:00",
-      "description": "Constellation Energy Corp (CEG) 주식 움직였습니다 하락 5.25%에 12월4일: 변동을 뒷받침하는 사실 TradingKey",
-      "category": "전력시장",
-      "priority": false
-    },
-    {
-      "id": "65b16a101af8",
-      "title": "슈나이더 일렉트릭, 가트너 ‘피지컬 AI 서비스 마켓 셰이퍼’ 재선정 - 올포칩",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Hd1c1ZWsyRV9WY3JQSW9LLW9LaWZXYUlndVlRaTkwRU5ONk11RmdRdy1kdlkxMEtDRmI5dC1oSjhwRFQ1aXdUbDZfU0Nud01YRG81MDQycnlTMEJYbmFMbw?oc=5",
-      "source": "올포칩",
-      "pubDate": "2026-12-04T18:10:47+00:00",
-      "description": "슈나이더 일렉트릭, 가트너 ‘피지컬 AI 서비스 마켓 셰이퍼’ 재선정 올포칩",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "5edc438eb846",
-      "title": "Ge Vernova Inc (GEV) 주식 움직였습니다 하락 6.08%에 12월4일: 변동 원인 - TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGpVTW5iRGpKYmtkaFFiUEpHX3Y3MWNzUFloaTBiblctVFlYS0swYU9qVHNBTVg5SnRQMmJPZ21PemNhdW9JQnRlLTNsbGd5SlhZMWtDOEttRkJQRlltUnRUVE94U1B6ZXpibUlxREpiX0VfdFZKUDZrbmhiODRmeUhRejVKbHktVmtBNE1R?oc=5",
-      "source": "TradingKey",
-      "pubDate": "2026-12-04T17:17:13+00:00",
-      "description": "Ge Vernova Inc (GEV) 주식 움직였습니다 하락 6.08%에 12월4일: 변동 원인 TradingKey",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "2cfae9c1d583",
-      "title": "독일 재생에너지 비중 65.4%, 3분기 최고치 - 토큰포스트",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZVkZBejdINVQ2aTZBa2REQ0VWbXVmeEhsUkpWcmhGUWtyX3dHTVF2cG5uSXczdmNfY1RfejhhMzRaMXhBOER6QWd2UGV0azZQMmwxRUFHTdIBXEFVX3lxTE9zWVYxNkIzM0ZkWFBGZXR1a281YlNFQjA4OGNLbXlnRzFGalo1bVR1MXlYUWxmclJTSThDM3pXdG9Fc29CZWdQQ09tZTRNZDFHcmJmZUpQZTFlUUlC?oc=5",
-      "source": "토큰포스트",
-      "pubDate": "2026-12-04T16:52:22+00:00",
-      "description": "독일 재생에너지 비중 65.4%, 3분기 최고치 토큰포스트",
-      "category": "전력시장",
-      "priority": false
-    },
-    {
-      "id": "270de170d1b9",
-      "title": "에너지 상품 파생상품 거래 시장 개발. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGpfODkzakc1dm9NamZnb1lneVB5c3NLNDRPcmYxQjZhM09idzlydGtfTUd1UTc4eG5tSU1Fa3pndXotYjE2bXVKcVlERnFadTFQcWlNNUtPSGF3d1hzbU96aU1fQnFKY1VVVU5aampFbHoza2dYRzdSMVJWNmVwSlpkeXZmTlRKcmt6M1c4Wk1oall0b19pZDFDQTVfWE1veTFYTDRFcw?oc=5",
-      "source": "Vietnam.vn",
-      "pubDate": "2026-12-04T16:47:21+00:00",
-      "description": "에너지 상품 파생상품 거래 시장 개발. Vietnam.vn",
-      "category": "전력시장",
-      "priority": false
-    },
-    {
-      "id": "1beec02dec9f",
-      "title": "영국 오프젬, 풍력 거래 전 출력 감축 논의 - 토큰포스트",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53MnNSanNVQXMyQXF4UVJlTS0tMEJyeTJ6RXB4bFFWR1RhWEtBN2NBeEczVG9mZmUwbFhFUEN4ZlJDeFVTcHBYRjFUYzZlQWNvVFJkaXFR0gFbQVVfeXFMUDJrc0JHencxZ0Q3d1Y1NzZMaUxKbWRqc0FCNHFMQ1Z6Y1IyckZuMXdPM3FjRHIzdUhGYW1IRjhWaVR0b1dRU20wMzB1T0hyMlhnZ25qWldMVUdqYw?oc=5",
-      "source": "토큰포스트",
-      "pubDate": "2026-12-04T15:52:07+00:00",
-      "description": "영국 오프젬, 풍력 거래 전 출력 감축 논의 토큰포스트",
-      "category": "전력시장",
-      "priority": false
-    },
-    {
-      "id": "c67950070d29",
-      "title": "'AI 수익성 우려' 직격탄…전력기기·전자부품주 10% 안팎 급락 - https://www.newscenterkorea.com/",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NVUQzWEl6ZWxZeXZqQlhQMi1HUXp0ZjVGMURsNEZfeDhPejlaVy1sS1ZZNnRtVmJHcVM1QXljNGZsYmJyX3MtVXlLRGFKa3huNDAyV0pDY3Nhdk5zaVVSbXkzcmYxY0sweE1rZVdoMGlrZw?oc=5",
-      "source": "https://www.newscenterkorea.com/",
-      "pubDate": "2026-12-04T15:44:14+00:00",
-      "description": "'AI 수익성 우려' 직격탄…전력기기·전자부품주 10% 안팎 급락 https://www.newscenterkorea.com/",
-      "category": "전력시장",
-      "priority": false
-    },
-    {
-      "id": "fc5d9cd5ee59",
-      "title": "유틸리티 규모 전력 최적화 장치 시장 2035년 전망: 계통형성 의무화와 하이브리드 저장 수요가 성장 견인 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOHd5ZmJTOUNSZ2xGejFSREpRbExFVGtBYzg4R3E2NnNuSm9nXzUzTm9rTGlRMGpESlFCUm1Sd2ZSeXhLekM4WFhRRXp2cHZodHp6ZVpzRVRMd3VOai1Dc240Qk5oQXg2NExySkFpWURyQTd3VDB6OWg5TG14VWdHUy1OWWpmTG51R04yRjZSOTl6cDBjc0EwSHNONlYyWllRNTVDSm1MYjg2VFZISzZZOHhTcnF5N2luc3R3aGtscjFTdGdXMFdUR3c5N1dxSmdSSlpPY2V2NGJHWEtYSGFzWQ?oc=5",
-      "source": "IndexBox",
-      "pubDate": "2026-12-04T15:11:11+00:00",
-      "description": "유틸리티 규모 전력 최적화 장치 시장 2035년 전망: 계통형성 의무화와 하이브리드 저장 수요가 성장 견인 IndexBox",
-      "category": "전력시장",
-      "priority": false
-    },
-    {
-      "id": "68922e49ca0d",
-      "title": "트럼프,‘인프라 인허가 단축법’ 서명 - 미주한국일보",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpWDN4SVYzZVNzbU9heEs5dTdiLXF2ZG5mUGJJTy02REZ0VHRyZERzSEwxZERiUndZWkVySTZhVzktcXhhUVhTVFF6bHNCVzF1Z3M4NFF3?oc=5",
-      "source": "미주한국일보",
-      "pubDate": "2026-12-04T14:59:04+00:00",
-      "description": "트럼프,‘인프라 인허가 단축법’ 서명 미주한국일보",
-      "category": "AI",
-      "priority": false
-    },
-    {
-      "id": "060d6234682c",
-      "title": "전압형 컨버터 스테이션 시장 2035년 전망: 재생에너지 연계가 성장 견인 - 뉴스 및 통계 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUmlwMWZyblJzWkN3QW5VN3hINy1iempjUEJLSTJwa2VVYWVQS1lZTWk2RjFpa0Z2dTU3c3NNX3NiV2swT3ZTRkU0bE5UNXNzdHJxTUsxd1V0ZE5JMGc1RklLT0lYV1lyT0czb3RzY3lONlp4V2RSa0d0LXFPMy12blJyeklUUWFIbmE1RUxPaEdVSFV0YXhLS1VoMUJPM1gwZUNmVFNnclEzazUyY1JXaDVldHNXeUU4WWViNWFING1nR0p0THdOUmQxUQ?oc=5",
-      "source": "IndexBox",
-      "pubDate": "2026-12-04T14:01:09+00:00",
-      "description": "전압형 컨버터 스테이션 시장 2035년 전망: 재생에너지 연계가 성장 견인 - 뉴스 및 통계 IndexBox",
-      "category": "전력시장",
       "priority": false
     }
   ]
